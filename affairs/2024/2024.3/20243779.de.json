@@ -1,6 +1,6 @@
 {
   "id": 20243779,
-  "updated": "2026-11-20T17:16:02Z",
+  "updated": "2026-12-16T10:12:30Z",
   "additionalIndexing": "44;28;15",
   "affairType": {
     "abbreviation": "Mo.",
@@ -55,6 +55,21 @@
             "date": "2026-04-27T00:00:00Z",
             "text": "Annahme",
             "type": 20
+          },
+          {
+            "category": {
+              "id": 3,
+              "name": "Normal"
+            },
+            "council": {
+              "abbreviation": "SR",
+              "id": 2,
+              "name": "Ständerat",
+              "type": "S"
+            },
+            "date": "2026-12-15T00:00:00Z",
+            "text": "Ablehnung",
+            "type": 22
           }
         ]
       },
@@ -203,6 +218,11 @@
           "date": "/Date(1795129200000+0100)/",
           "id": 207,
           "name": "In Ständerat geplant"
+        },
+        {
+          "date": "/Date(1797289200000+0100)/",
+          "id": 229,
+          "name": "Erledigt"
         }
       ],
       "texts": [
@@ -224,6 +244,22 @@
 
   ],
   "roles": [
+    {
+      "councillor": {
+        "code": 2786,
+        "gender": "m",
+        "id": 4083,
+        "name": "Grossen Jürg",
+        "officialDenomination": "Grossen Jürg"
+      },
+      "faction": {
+        "abbreviation": "Fraktion GL",
+        "code": "GL",
+        "id": 137,
+        "name": "Grünliberale Fraktion"
+      },
+      "type": "author"
+    },
     {
       "councillor": {
         "code": 10831,
@@ -653,28 +689,12 @@
         "officialDenomination": "Bühler"
       },
       "type": "cosign"
-    },
-    {
-      "councillor": {
-        "code": 2786,
-        "gender": "m",
-        "id": 4083,
-        "name": "Grossen Jürg",
-        "officialDenomination": "Grossen Jürg"
-      },
-      "faction": {
-        "abbreviation": "Fraktion GL",
-        "code": "GL",
-        "id": 137,
-        "name": "Grünliberale Fraktion"
-      },
-      "type": "author"
     }
   ],
   "shortId": "24.3779",
   "state": {
-    "id": 207,
-    "name": "In Ständerat geplant",
+    "id": 229,
+    "name": "Erledigt",
     "doneKey": "0",
     "newKey": 0
   },
