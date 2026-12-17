@@ -1,6 +1,6 @@
 {
   "id": 20243082,
-  "updated": "2026-11-20T17:19:40Z",
+  "updated": "2026-12-17T11:28:51Z",
   "additionalIndexing": "55;2846",
   "affairType": {
     "abbreviation": "Mo.",
@@ -55,6 +55,21 @@
             "date": "2026-03-19T00:00:00Z",
             "text": "Annahme",
             "type": 20
+          },
+          {
+            "category": {
+              "id": 3,
+              "name": "Normal"
+            },
+            "council": {
+              "abbreviation": "SR",
+              "id": 2,
+              "name": "Ständerat",
+              "type": "S"
+            },
+            "date": "2026-12-17T00:00:00Z",
+            "text": "Annahme mit Änderung",
+            "type": 0
           }
         ]
       },
@@ -130,6 +145,31 @@
           "registrations": [
             {
               "correspondents": [
+
+              ]
+            }
+          ]
+        },
+        {
+          "committee": {
+            "abbreviation": "N/A-D-V",
+            "id": 9999,
+            "name": "Provisorische Kommission-V",
+            "abbreviation1": "Dummy-D-V",
+            "abbreviation2": "Dummy-D-V",
+            "committeeNumber": 9999,
+            "council": {
+              "abbreviation": "V",
+              "id": 3,
+              "name": "Vereinigte Bundesversammlung",
+              "type": "B"
+            },
+            "typeCode": 3
+          },
+          "date": "2026-12-10T12:22:14Z",
+          "registrations": [
+            {
+              "correspondents": [
                 {
                   "council": {
                     "abbreviation": "SR",
@@ -138,11 +178,11 @@
                     "type": "S"
                   },
                   "councillor": {
-                    "code": 3067,
+                    "code": 3196,
                     "gender": "m",
-                    "id": 4159,
-                    "name": "Chiesa Marco",
-                    "officialDenomination": "Chiesa"
+                    "id": 4241,
+                    "name": "Stark Jakob",
+                    "officialDenomination": "Stark"
                   },
                   "faction": {
                     "abbreviation": "Fraktion V",
@@ -150,7 +190,7 @@
                     "id": 4,
                     "name": "Fraktion der Schweizerischen Volkspartei"
                   },
-                  "language": "it"
+                  "language": "de"
                 }
               ]
             }
@@ -203,6 +243,11 @@
           "date": "/Date(1795129200000+0100)/",
           "id": 207,
           "name": "In Ständerat geplant"
+        },
+        {
+          "date": "/Date(1797462000000+0100)/",
+          "id": 208,
+          "name": "In Kommission des Nationalrats"
         }
       ],
       "texts": [
@@ -253,6 +298,22 @@
         "officialDenomination": "Imark"
       },
       "type": "cosign"
+    },
+    {
+      "councillor": {
+        "code": 10836,
+        "gender": "m",
+        "id": 10836,
+        "name": "Kolly Nicolas",
+        "officialDenomination": "Kolly"
+      },
+      "faction": {
+        "abbreviation": "Fraktion V",
+        "code": "V",
+        "id": 4,
+        "name": "Fraktion der Schweizerischen Volkspartei"
+      },
+      "type": "author"
     },
     {
       "councillor": {
@@ -333,28 +394,12 @@
         "officialDenomination": "Nicolet"
       },
       "type": "cosign"
-    },
-    {
-      "councillor": {
-        "code": 10836,
-        "gender": "m",
-        "id": 10836,
-        "name": "Kolly Nicolas",
-        "officialDenomination": "Kolly"
-      },
-      "faction": {
-        "abbreviation": "Fraktion V",
-        "code": "V",
-        "id": 4,
-        "name": "Fraktion der Schweizerischen Volkspartei"
-      },
-      "type": "author"
     }
   ],
   "shortId": "24.3082",
   "state": {
-    "id": 207,
-    "name": "In Ständerat geplant",
+    "id": 208,
+    "name": "In Kommission des Nationalrats",
     "doneKey": "0",
     "newKey": 0
   },

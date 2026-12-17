@@ -1,6 +1,6 @@
 {
   "id": 20233828,
-  "updated": "2026-11-20T17:17:19Z",
+  "updated": "2026-12-17T12:53:49Z",
   "additionalIndexing": "52;55",
   "affairType": {
     "abbreviation": "Mo.",
@@ -64,6 +64,21 @@
             "date": "2025-06-19T00:00:00Z",
             "text": "Adozione",
             "type": 20
+          },
+          {
+            "category": {
+              "id": 3,
+              "name": "Normale"
+            },
+            "council": {
+              "abbreviation": "CS",
+              "id": 2,
+              "name": "Consiglio degli Stati",
+              "type": "S"
+            },
+            "date": "2026-12-17T00:00:00Z",
+            "text": "Adozione",
+            "type": 20
           }
         ]
       },
@@ -118,22 +133,7 @@
           "registrations": [
             {
               "correspondents": [
-                {
-                  "council": {
-                    "abbreviation": "CS",
-                    "id": 2,
-                    "name": "Consiglio degli Stati",
-                    "type": "S"
-                  },
-                  "councillor": {
-                    "code": 3067,
-                    "gender": "m",
-                    "id": 4159,
-                    "name": "Chiesa Marco",
-                    "officialDenomination": "Chiesa"
-                  },
-                  "language": "it"
-                }
+
               ]
             }
           ]
@@ -158,6 +158,46 @@
           "registrations": [
 
           ]
+        },
+        {
+          "committee": {
+            "abbreviation": "N/A-I-V",
+            "id": 9999,
+            "name": "Commissione provvisoria-V",
+            "abbreviation1": "Dummy-I-V",
+            "abbreviation2": "Dummy-I-V",
+            "committeeNumber": 9999,
+            "council": {
+              "abbreviation": "AF",
+              "id": 3,
+              "name": "Assemblea federale plenaria",
+              "type": "B"
+            },
+            "typeCode": 3
+          },
+          "date": "2026-12-09T10:07:27Z",
+          "registrations": [
+            {
+              "correspondents": [
+                {
+                  "council": {
+                    "abbreviation": "CS",
+                    "id": 2,
+                    "name": "Consiglio degli Stati",
+                    "type": "S"
+                  },
+                  "councillor": {
+                    "code": 3105,
+                    "gender": "m",
+                    "id": 4204,
+                    "name": "Rieder Beat",
+                    "officialDenomination": "Rieder"
+                  },
+                  "language": "de"
+                }
+              ]
+            }
+          ]
         }
       ],
       "references": [
@@ -180,7 +220,7 @@
         {
           "date": "/Date(1693346400000+0200)/",
           "id": 203,
-          "name": "La dichiarazione sull’intervento è disponibile"
+          "name": "Il parere sull'intervento è disponibile"
         },
         {
           "date": "/Date(1750284000000+0200)/",
@@ -196,6 +236,11 @@
           "date": "/Date(1795129200000+0100)/",
           "id": 207,
           "name": "Pianificato nel Consiglio degli Stati"
+        },
+        {
+          "date": "/Date(1797462000000+0100)/",
+          "id": 209,
+          "name": "Trasmesso al Consiglio federale"
         }
       ],
       "texts": [
@@ -217,6 +262,16 @@
 
   ],
   "roles": [
+    {
+      "councillor": {
+        "code": 3121,
+        "gender": "m",
+        "id": 4220,
+        "name": "Roduit Benjamin",
+        "officialDenomination": "Roduit"
+      },
+      "type": "assuming"
+    },
     {
       "councillor": {
         "code": 3163,
@@ -259,6 +314,21 @@
     },
     {
       "councillor": {
+        "code": 2776,
+        "gender": "m",
+        "id": 4072,
+        "name": "Regazzi Fabio",
+        "officialDenomination": "Regazzi"
+      },
+      "faction": {
+        "abbreviation": "Gruppo M-E",
+        "id": 3,
+        "name": "Il Gruppo del Centro. Alleanza del Centro. PEV."
+      },
+      "type": "author"
+    },
+    {
+      "councillor": {
         "code": 2754,
         "gender": "m",
         "id": 4052,
@@ -286,37 +356,12 @@
         "officialDenomination": "Marchesi"
       },
       "type": "cosign"
-    },
-    {
-      "councillor": {
-        "code": 2776,
-        "gender": "m",
-        "id": 4072,
-        "name": "Regazzi Fabio",
-        "officialDenomination": "Regazzi"
-      },
-      "faction": {
-        "abbreviation": "Gruppo M-E",
-        "id": 3,
-        "name": "Il Gruppo del Centro. Alleanza del Centro. PEV."
-      },
-      "type": "author"
-    },
-    {
-      "councillor": {
-        "code": 3121,
-        "gender": "m",
-        "id": 4220,
-        "name": "Roduit Benjamin",
-        "officialDenomination": "Roduit"
-      },
-      "type": "assuming"
     }
   ],
   "shortId": "23.3828",
   "state": {
-    "id": 207,
-    "name": "Pianificato nel Consiglio degli Stati",
+    "id": 209,
+    "name": "Trasmesso al Consiglio federale",
     "doneKey": "0",
     "newKey": 0
   },
