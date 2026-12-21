@@ -1,6 +1,6 @@
 {
   "id": 20264401,
-  "updated": "2026-12-17T06:55:34Z",
+  "updated": "2026-12-21T16:57:40Z",
   "additionalIndexing": "28;1216;34",
   "affairType": {
     "abbreviation": "Mo.",
@@ -49,6 +49,31 @@
             "date": "2026-12-16T00:00:00Z",
             "text": "Adoption",
             "type": 20
+          },
+          {
+            "category": {
+              "id": 3,
+              "name": "Normal"
+            },
+            "committee": {
+              "abbreviation": "CAJ-CN",
+              "id": 12,
+              "name": "Commission des affaires juridiques CN",
+              "abbreviation1": "CAJ-N",
+              "abbreviation2": "CAJ",
+              "committeeNumber": 12,
+              "council": {
+                "abbreviation": "CN",
+                "id": 1,
+                "name": "Conseil national",
+                "type": "N"
+              },
+              "typeCode": 1
+            },
+            "council": null,
+            "date": "2027-01-15T00:00:00Z",
+            "text": "Examen prévu",
+            "type": 0
           }
         ]
       },
@@ -62,7 +87,48 @@
 
       ],
       "preConsultations": [
+        {
+          "committee": {
+            "abbreviation": "CAJ-CN",
+            "id": 12,
+            "name": "Commission des affaires juridiques CN",
+            "abbreviation1": "CAJ-N",
+            "abbreviation2": "CAJ",
+            "committeeNumber": 12,
+            "council": {
+              "abbreviation": "CN",
+              "id": 1,
+              "name": "Conseil national",
+              "type": "N"
+            },
+            "typeCode": 1
+          },
+          "date": "2026-12-21T00:00:00Z",
+          "registrations": [
 
+          ]
+        },
+        {
+          "committee": {
+            "abbreviation": "CAJ-CE",
+            "id": 25,
+            "name": "Commission des affaires juridiques CE",
+            "abbreviation1": "CAJ-E",
+            "abbreviation2": "CAJ",
+            "committeeNumber": 25,
+            "council": {
+              "abbreviation": "CE",
+              "id": 2,
+              "name": "Conseil des Etats",
+              "type": "S"
+            },
+            "typeCode": 1
+          },
+          "date": "2026-12-21T00:00:00Z",
+          "registrations": [
+
+          ]
+        }
       ],
       "references": [
 
@@ -95,6 +161,11 @@
           "date": "/Date(1797375600000+0100)/",
           "id": 208,
           "name": "En commission du Conseil national"
+        },
+        {
+          "date": "/Date(1797807600000+0100)/",
+          "id": 204,
+          "name": "Attribué à la commission compétente"
         }
       ],
       "texts": [
@@ -248,16 +319,6 @@
     },
     {
       "councillor": {
-        "code": 2776,
-        "gender": "m",
-        "id": 4072,
-        "name": "Regazzi Fabio",
-        "officialDenomination": "Regazzi"
-      },
-      "type": "author"
-    },
-    {
-      "councillor": {
         "code": 10802,
         "gender": "m",
         "id": 10802,
@@ -345,12 +406,22 @@
         "officialDenomination": "Fivaz Fabien"
       },
       "type": "cosign"
+    },
+    {
+      "councillor": {
+        "code": 2776,
+        "gender": "m",
+        "id": 4072,
+        "name": "Regazzi Fabio",
+        "officialDenomination": "Regazzi"
+      },
+      "type": "author"
     }
   ],
   "shortId": "26.4401",
   "state": {
-    "id": 208,
-    "name": "En commission du Conseil national",
+    "id": 204,
+    "name": "Attribué à la commission compétente",
     "doneKey": "0",
     "newKey": 0
   },
